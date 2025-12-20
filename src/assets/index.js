@@ -109,22 +109,22 @@ export const CONTENT = {
         {
           no: "02",
           flowName: "Eksplorasi",
-          flowDescription: "Kami membantu mengeksplorasi pilihan kain, warna, tekstur, busa, dan detail finishing. Inspirasi bisa datang dari konsep interior, suasana ruang, hingga identitas brand (untuk proyek komersial)."
+          flowDescription: "Kami membantu mengeksplorasi pilihan kain, warna, tekstur, busa, dan detail finishing. Pada tahap ini juga dilakukan penentuan density busa mulai dari soft, medium, hingga hard agar kenyamanan dan karakter produk sesuai preferensi Anda. Inspirasi dapat berasal dari konsep interior, suasana ruang, hingga identitas brand (untuk proyek komersial)."
         },
         {
           no: "03",
           flowName: "Perancangan",
-          flowDescription: "Kami menyusun rancangan upholstery yang sesuai, baik berupa sketsa, moodboard, maupun visualisasi sederhana. Pada tahap ini kami berkolaborasi erat dengan Anda agar desain benar-benar sesuai dengan harapan."
+          flowDescription: "Setelah Anda menentukan referensi desain, tim R&D kami akan menyusun rancangan upholstery yang sesuai, mulai dari sketsa, moodboard, hingga visualisasi dasar. R&D kemudian membuat gambar kerja menggunakan AutoCAD agar desain benar-benar presisi dan sesuai dengan ekspektasi Anda."
         },
         {
           no: "04",
           flowName: "Pengembangan",
-          flowDescription: "Setelah desain disetujui, kami memilih material final dan memulai proses produksi. Tim upholsterer ahli kami mengerjakan setiap detail—mulai dari rangka, jahitan, hingga finishing. Waktu pengerjaan dan anggaran ditetapkan secara transparan."
+          flowDescription: "Setelah desain disetujui dan gambar kerja di-approval, kami memilih material final dan memulai proses produksi. Tim R&D menyiapkan pattern 1:1 sebagai acuan utama dalam tahap pembuatan. Tim upholsterer ahli kami mengerjakan setiap detail—mulai dari pembuatan rangka, penjahitan, hingga proses finishing. Waktu pengerjaan dan anggaran ditetapkan secara transparan."
         },
         {
           no: "05",
           flowName: "Penyelesaian & Pengiriman",
-          flowDescription: "Furniture Custom Anda diselesaikan dengan pekerja terbaik kami. Kami pastikan hasilnya nyaman, tahan lama, dan estetis. Produk kemudian dikirim dan dipasang dengan rapi, siap mempercantik ruang Anda."
+          flowDescription: "Furniture custom Anda diselesaikan oleh tenaga terbaik kami. Kami memastikan hasil akhirnya nyaman, tahan lama, dan memiliki tampilan yang memikat. Produk kemudian dikirim dan dipasang dengan rapi, siap menyempurnakan ruang Anda."
         }
       ]
     },
@@ -260,7 +260,7 @@ export const CONTENT = {
         category: 'sofa_lounge',
         projectDescription: 'Proyek ini dimulai dari kebutuhan Hotel Indonesia Kempinski untuk menghadirkan furnitur lounge yang tidak hanya elegan, tetapi juga nyaman digunakan oleh tamu. Kami merancang desain dengan menyesuaikan gaya interior hotel, memilih material premium yang tahan lama, dan memastikan setiap detail pengerjaan dilakukan dengan standar tinggi. Proporsi dudukan, tinggi sandaran, sudut kemiringan, density busa, serta finishing tepi jahitan diuji dalam beberapa prototype untuk mendapatkan kombinasi kenyamanan dan estetika yang seimbang.',
         resultDescription: 'Pengerjaan dimulai dari proses desain yang menyesuaikan dengan konsep interior hotel. Kami memilih material premium dengan kombinasi kain upholstery lembut dan rangka kayu solid untuk ketahanan jangka panjang. Tantangan terbesar ada pada menjaga keseimbangan antara estetika elegan dan kenyamanan maksimal bagi para tamu. Setelah melalui tahapan produksi yang teliti, sofa berhasil dipasang dengan presisi di area lounge. Hasil akhirnya adalah sofa custom dengan tampilan modern-klasik yang menyatu sempurna dengan nuansa hotel. Pihak manajemen sangat puas, dan sofa ini kini menjadi salah satu elemen yang paling banyak diapresiasi oleh tamu yang berkunjung.',
-        images: ['/images/portfolio/sample3.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg']
+        images: ['/images/portfolio/sample7.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg']
       },
       { 
         id: 2,  
@@ -269,7 +269,7 @@ export const CONTENT = {
         category: 'dining_chair',
         projectDescription: 'Social House, sebagai restoran dengan tingkat okupansi tinggi, membutuhkan kursi makan yang mampu menahan penggunaan intensif tanpa mengorbankan estetika fine dining. Proyek dimulai dengan observasi mendalam pada alur servis staf dan pola interaksi pengunjung untuk menentukan dimensi yang optimal—cukup nyaman untuk durasi makan panjang, namun tetap efisien dalam penggunaan ruang. Material menjadi fokus utama; kami menyeleksi bahan pelapis yang mudah dibersihkan, tahan noda, namun tetap memberikan sentuhan taktil yang mewah. Stabilitas struktur menjadi prioritas, dengan pengembangan sistem sambungan rangka internal yang dirancang khusus untuk mencegah decit dan goyangan bahkan setelah ribuan kali diduduki.',
         resultDescription: 'Hasil akhirnya adalah seri kursi makan yang secara ergonomis menopang area lumbar secara natural, mengurangi kelelahan dan meningkatkan kenyamanan tamu. Konstruksi rangka menggunakan kombinasi kayu mahoni solid dengan teknik sambungan tenon tersembunyi yang canggih, memastikan umur pakai yang jauh lebih panjang di lingkungan komersial yang sibuk. Pihak manajemen melaporkan adanya peningkatan efisiensi rotasi meja; tamu merasa sangat nyaman sehingga menikmati waktu mereka tanpa perlu sering menggeser posisi duduk. Kursi ini tidak hanya memenuhi brief fungsional, tetapi juga memperkuat citra premium dari restoran.',
-        images: ['/images/portfolio/sample2.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg']
+        images: ['/images/portfolio/sample9.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg']
       },
       { 
         id: 3,  
@@ -278,7 +278,7 @@ export const CONTENT = {
         category: 'armchair',
         projectDescription: 'Klien memiliki permintaan spesifik untuk mengisi ruang baca pribadinya: dua unit armchair yang berfungsi sebagai focal point, memancarkan aura hangat dan intim tanpa mendominasi ruang. Tantangannya adalah menerjemahkan sensasi yang diinginkan menjadi bentuk fisik. Kami melalui proses validasi beberapa varian komposisi busa, dari memory foam hingga latex, untuk mencapai formula presisi yang kami sebut “sink softly, hold firmly”—sensasi tenggelam lembut saat pertama duduk, yang kemudian ditopang dengan kuat. Pemilihan kain juga melalui proses kurasi ketat untuk menemukan velvet yang tepat.',
         resultDescription: 'Armchair yang dihasilkan menggunakan kain velvet matte dengan teknologi anti-crush, memastikan tampilannya tetap mewah tanpa jejak dudukan. Detail seperti piping halus yang mengikuti kontur kursi dan penentuan sudut sandaran ideal pada 105° diciptakan khusus untuk postur membaca yang rileks. Secara visual, tekstur kain yang unik memantulkan cahaya dari lampu baca secara lembut, memberikan ilusi ruang yang lebih dalam dan cozy. Klien merasa sangat puas karena kedua armchair ini berhasil menjadi \'jiwa\' dari ruang baca tersebut, sesuai dengan visi awalnya.',
-        images: ['/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample.jpg']
+        images: ['/images/portfolio/sample5.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample.jpg']
       },
       { 
         id: 4,  
@@ -296,7 +296,7 @@ export const CONTENT = {
         category: 'sofa_lounge',
         projectDescription: 'Tantangan utama pada proyek ini adalah ruang keluarga berbentuk L di sebuah apartemen dengan bukaan kaca besar yang menyajikan pemandangan kota. Klien mensyaratkan sofa sectional berkapasitas besar untuk keluarga, namun dengan satu syarat mutlak: tidak boleh menghalangi pemandangan. Kami merancang sofa dengan profil rendah (low profile) dan mengembangkan modul yang dapat dikonfigurasi, termasuk sebuah chaise longue yang posisinya dapat dipindah ke sisi kiri atau kanan sesuai kebutuhan, memberikan fleksibilitas tata letak di masa depan.',
         resultDescription: 'Sofa sectional yang kami produksi menyatu secara harmonis dengan arsitektur ruang. Dengan tinggi sandaran yang dirancang tepat di bawah garis jendela, aliran cahaya alami dan pemandangan kota tetap maksimal. Meskipun ukurannya besar, desainnya yang ramping dan kaki yang sedikit terangkat memberikan kesan ringan dan tidak masif. Sofa ini berhasil mentransformasi ruang keluarga menjadi area komunal yang fungsional dan nyaman tanpa mengorbankan aset terbesar dari properti tersebut: pemandangannya yang spektakuler.',
-        images: ['/images/portfolio/sample3.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg']
+        images: ['/images/portfolio/sample6.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg']
       },
       { 
         id: 6,  
@@ -305,7 +305,7 @@ export const CONTENT = {
         category: 'sofa_lounge',
         projectDescription: 'Untuk lobi sebuah kantor butik di area Senopati, di mana kesan pertama sangat penting namun ruang sangat terbatas, kami ditugaskan untuk menciptakan sofa tamu yang ideal. Tuntutannya adalah sofa yang terlihat premium dan berkelas, namun memiliki jejak fisik (footprint) yang minimal. Fokus utama desain kami adalah pada rekayasa proporsi. Lebar sandaran tangan (armrest) dipersempit secara signifikan, dan kedalaman dudukan dioptimalkan untuk kenyamanan jangka pendek khas ruang tunggu, menghemat ruang berharga tanpa mengorbankan postur duduk yang baik.',
         resultDescription: 'Hasilnya adalah sebuah sofa dua dudukan yang ringkas namun tetap memancarkan aura profesional. Desainnya yang ramping memberikan impresi pertama yang tajam dan modern, selaras dengan citra perusahaan. Bobotnya yang relatif ringan dan ukurannya yang efisien juga membuatnya mudah dipindahkan atau direkonfigurasi oleh staf kantor untuk acara-acara kecil atau networking. Sofa ini menjadi bukti bahwa keterbatasan ruang tidak harus berarti kompromi pada gaya dan fungsionalitas.',
-        images: ['/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg']
+        images: ['/images/portfolio/sample10.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg']
       },
       { 
         id: 7,  
@@ -314,7 +314,7 @@ export const CONTENT = {
         category: 'sofa_lounge',
         projectDescription: 'Ruang tunggu eksekutif di kantor pusat CIMB Niaga memerlukan furnitur yang mencerminkan status, keseriusan, dan kenyamanan. Proyek ini berfokus pada penciptaan sofa dengan dukungan ergonomis yang subtle—tidak terlihat seperti kursi ortopedi, namun terasa menopang. Kami secara spesifik merancang ketinggian dudukan dan kekerasan busa untuk memastikan transisi dari posisi duduk ke berdiri tetap mudah dan effortless, sebuah detail penting bagi pengguna yang sering mengenakan setelan formal. Palet warna dan tekstur material dipilih untuk menciptakan suasana profesional yang hangat dan menenangkan.',
         resultDescription: 'Salah satu keberhasilan tak terduga dari desain ini adalah properti akustik dari material upholstery yang kami pilih. Kain tenun dengan kerapatan tinggi ini terbukti membantu meredam kebisingan sekitar, secara efektif meningkatkan privasi percakapan di dalam lounge. Sofa ini tidak hanya berfungsi sebagai tempat duduk, tetapi juga sebagai elemen yang berkontribusi dalam menciptakan lingkungan yang kondusif untuk diskusi bisnis yang rahasia, sebuah nilai tambah yang sangat dihargai oleh pihak manajemen.',
-        images: ['/images/portfolio/sample2.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample.jpg']
+        images: ['/images/portfolio/sample12.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample.jpg']
       },
       { 
         id: 8,  
@@ -341,7 +341,7 @@ export const CONTENT = {
         category: 'armchair',
         projectDescription: 'Foyer sebuah rumah peninggalan kolonial di Bandung memerlukan sebuah kursi aksen yang mampu menangkap karakter \'heritage\' bangunan tanpa membuatnya terasa seperti museum yang kuno. Klien ingin sebuah statement piece yang ikonik. Pilihan jatuh pada desain wing armchair klasik, namun dengan sentuhan modern. Kami mempertahankan proporsi dan siluet agung dari desain aslinya, tetapi melakukan inovasi pada konstruksi internal, mengganti sistem per dan isian tradisional dengan adaptasi busa multi-densitas modern untuk kenyamanan dan durabilitas superior.',
         resultDescription: 'Armchair yang dihasilkan menjadi jembatan visual yang sempurna antara masa lalu dan masa kini. Secara visual, ia mempertahankan keanggunan klasik yang memperkuat identitas rumah, namun saat diduduki, ia menawarkan kenyamanan yang tidak terduga dari sebuah kursi bergaya antik. Ditempatkan di foyer, kursi ini memberikan transisi yang lembut dan berkelas antara area masuk dan ruang utama, menyambut tamu dengan sebuah pelukan sejarah yang nyaman dan fungsional.',
-        images: ['/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample4.jpg']
+        images: ['/images/portfolio/sample8.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample4.jpg']
       },
       { 
         id: 11, 
@@ -350,7 +350,7 @@ export const CONTENT = {
         category: 'sofa_lounge',
         projectDescription: 'Bertempat di sebuah vila di Sentul dengan pemandangan taman tropis yang menakjubkan, klien memiliki satu permintaan utama: set sofa untuk ruang keluarga yang terasa substansial dan nyaman, tetapi sama sekali tidak menghalangi panorama. Untuk menjawab tantangan ini, kami mengembangkan konsep desain \'low profile\'. Ketinggian sandaran punggung (back height) sengaja diturunkan secara signifikan, sementara kedalaman dudukan (seat depth) diperlebar untuk mendorong postur duduk yang lebih santai dan berbaring, memaksimalkan fungsi relaksasi.',
         resultDescription: 'Hasil akhirnya adalah sebuah mahakarya keseimbangan. Set sofa ini memberikan kapasitas duduk yang luas dan kenyamanan mendalam bagi penghuni, namun secara visual tetap rendah dan tidak mengganggu. Pemandangan ke arah taman tetap terbuka lebar dan menjadi fokus utama ruangan. Dengan menghilangkan penghalang visual, ruang keluarga terasa jauh lebih lapang, menyatu dengan lanskap di luar, dan secara signifikan meningkatkan pengalaman relaksasi serta ketenangan di dalam vila.',
-        images: ['/images/portfolio/sample4.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg']
+        images: ['/images/portfolio/sample11.jpg','/images/portfolio/sample2.jpg','/images/portfolio/sample.jpg','/images/portfolio/sample3.jpg']
       },
       { 
         id: 12, 
@@ -359,7 +359,7 @@ export const CONTENT = {
         category: 'sofa_lounge',
         projectDescription: 'Sebuah resort mewah di Ubud, yang desainnya sangat kental dengan elemen alam tropis, membutuhkan sofa lobi yang tidak terasa seperti elemen asing, melainkan bagian integral dari arsitektur. Proyek ini dimulai bukan dengan sketsa, melainkan dengan eksplorasi material. Kami mempelajari tekstur dan warna dari material lokal yang dominan di lobi—batu andesit, kayu kelapa, dan bambu. Tone dan tekstur kain upholstery dipilih secara cermat untuk beresonansi dan mendukung palet material alam tersebut, menciptakan dialog visual yang harmonis.',
         resultDescription: 'Sofa lobi yang kami ciptakan berhasil menyatu dengan lingkungan sekitarnya. Bentuknya yang sedikit organik dan pilihan warnanya yang membumi membuatnya tampak seolah-olah tumbuh dari lantai lobi itu sendiri. Pihak manajemen resort melaporkan perubahan perilaku tamu yang menarik: durasi duduk rata-rata di lobi meningkat secara signifikan. Area lobi yang sebelumnya hanya area transit kini telah berubah menjadi titik kumpul utama dan ruang sosial yang hidup, di mana para tamu betah berlama-lama untuk bersantai dan menikmati suasana.',
-        images: ['/images/portfolio/sample2.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample.jpg']
+        images: ['/images/portfolio/sample13.jpg','/images/portfolio/sample3.jpg','/images/portfolio/sample4.jpg','/images/portfolio/sample.jpg']
       }
     ]
   },
